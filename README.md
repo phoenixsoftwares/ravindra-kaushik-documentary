@@ -2,7 +2,7 @@
 
 Prompts, script and production workflow for **"ब्लैक टाइगर: वो भारतीय जासूस जो पाकिस्तानी सेना में मेजर बना"** ("Black Tiger: the Indian spy who became a Major in the Pakistani Army"), a 5-minute 2D animated Hindi documentary from the YouTube channel **Bunty Speaks**.
 
-▶️ **Watch on YouTube:** _add video link here_
+▶️ **Watch on YouTube:** https://www.youtube.com/watch?v=9bKAs2r6MSM
 
 ---
 
