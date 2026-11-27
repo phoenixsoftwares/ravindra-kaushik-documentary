@@ -1,8 +1,3 @@
----
-name: bunty-speaks-2d-documentary
-description: End-to-end workflow for a "Bunty Speaks" Hindi 2D animated documentary — topic, pure-Hindi script, character sheets, filter-safe scene JSON prompts, scene/character folders, asset tracking, outro, thumbnails and YouTube upload.
----
-
 # Bunty Speaks — 2D Animated Hindi Documentary Workflow
 
 Use this workflow to produce a dark, cinematic, suspense-driven 2D animated documentary in pure Hindi for the YouTube channel **"Bunty Speaks"**, from topic selection to publishing. Follow the phases in order. Always wait for the user where a phase says so.
@@ -11,25 +6,43 @@ Image/video generation is done by the user in **Google Flow (Veo)**. Claude writ
 
 ---
 
-## 0. Project folder structure
+## Phase 0 — Connect the project folder (always first)
 
-The user connects a project root folder (e.g. `claude_prompts/`). Create and maintain:
+Before suggesting topics, make sure Claude can reach the project folder on the user's computer. Without it, no files can be created, checked or saved.
+
+1. Check whether a folder is already connected (device folder tools / `get_device_info`).
+2. If not, stop and ask the user to connect one before anything else:
+   > "शुरू करने से पहले, कृपया Claude desktop app में **+ → Add folder** से अपना प्रोजेक्ट फ़ोल्डर जोड़ें (उदाहरण: `claude_prompts`), ताकि मैं सारी फ़ाइलें वहीं बना और जाँच सकूँ। फ़ोल्डर जुड़ जाए तो **done** लिखें।"
+   >
+   > *(Before we start, please connect your project folder (for example `claude_prompts`) from the Claude desktop app using **+ → Add folder**, so I can create and check all the files there. Reply **done** once it's connected.)*
+3. Once connected, list the folder. If it already has `scenes/` or `story.md` from an earlier episode, ask whether to use a **new subfolder per episode** (recommended, e.g. `episode2_pokhran/`) so nothing gets overwritten.
+4. Only then move on to Phase 1.
+
+## Project folder structure
+
+Keep shared files in the root and give every episode its own folder, so a new story never overwrites an old one:
 
 ```
-<root>/
-├── story.md                 # full Hindi script
-├── progress.md              # asset tracker (auto-updated)
-├── workflow.md              # this file
-├── characters/
-│   └── character1..N/       # Image_Prompt.json, Details.md
-├── scenes/
-│   └── scene1..N/           # Image_Prompt.json, Video_Prompt.json, Details.md (+ user's image/video, music.mp3)
-├── disclaimer/              # Image_Prompt.json, Video_Prompt.json
-├── outro/                   # Bunty like/subscribe outro prompts
-├── thumbnails/              # 1280x720 thumbnail options
-├── voices/                  # voiceover recordings
-└── music/                   # background music
+<root>/                          # e.g. claude_prompts/ (the GitHub repo)
+├── workflow.md                  # this file
+├── README.md
+├── .gitignore                   # keeps images, videos and audio out of Git
+├── episode1_black_tiger/        # one folder per episode
+└── episode2_<topic>/
+    ├── story.md                 # full Hindi script
+    ├── progress.md              # asset tracker (auto-updated)
+    ├── characters/
+    │   └── character1..N/       # Image_Prompt.json, Details.md
+    ├── scenes/
+    │   └── scene1..N/           # Image_Prompt.json, Video_Prompt.json, Details.md (+ user's image/video, music.mp3)
+    ├── disclaimer/              # Image_Prompt.json, Video_Prompt.json
+    ├── outro/                   # Bunty like/subscribe outro prompts
+    ├── thumbnails/              # 1280x720 thumbnail options
+    ├── voices/                  # voiceover recordings
+    └── music/                   # background music
 ```
+
+Episode 1 (Black Tiger) currently sits directly in the root; it can be moved into `episode1_black_tiger/` later.
 
 **File naming the user should follow** (prevents mix-ups): `sceneN_img.jpg` and `sceneN_video.mp4` inside `scenes/sceneN/`.
 
@@ -37,9 +50,16 @@ The user connects a project root folder (e.g. `claude_prompts/`). Create and mai
 
 ## Phase 1 — Topic selection
 
-Suggest **3 trending, well-documented** true story ideas (espionage, crime, history, intelligence ops), each with a 2–3 line dark hook that opens with a date, time and place. Then ask exactly:
+Present the choices as a numbered list:
+
+- **0 — अपनी कहानी (your own story):** always offered first. If the user picks 0, ask for the topic or a short summary (and any sources they want used), then continue to Phase 2.
+- **1, 2, 3:** three **trending, well-documented** true story ideas (espionage, crime, history, intelligence ops), each with a 2–3 line dark hook that opens with a date, time and place.
+
+Then ask exactly:
 
 > "क्या आपके पास खुद की कोई कहानी है, या मैं इनमें से किसी एक पर काम शुरू करूं?"
+
+and add: "अपनी कहानी के लिए **0** लिखें, या **1**, **2**, **3** में से कोई एक चुनें।" ("Type **0** for your own story, or pick **1**, **2** or **3**.")
 
 ## Phase 2 — Duration
 
