@@ -1,0 +1,10 @@
+{
+  "scene_number": 79,
+  "duration_seconds": 6,
+  "camera_movement": "slow push-in mirroring scene 1, 6 seconds",
+  "character_animation": "none",
+  "background_animation": "fog swirling, crows motionless",
+  "lighting_dynamics": "watchtower lamp flickers and nearly dies out",
+  "cinematic_pacing": "slow, foreboding",
+  "transition": "dissolve into the cell"
+}

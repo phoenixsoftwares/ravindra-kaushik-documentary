@@ -1,0 +1,12 @@
+{
+  "character_number": 8,
+  "style": "2D animated cinematic style, Disney and anime hybrid, professional character model sheet, three full-body views side by side on a plain light grey background: front view, side view (profile), back view, identical proportions and colors in all views, clean line art, soft cel shading, neutral studio lighting for color reference, no text, no logos, no flags",
+  "character": "South Asian man age 35, stocky medium build, dark-brown skin, square face, nervous darting eyes, thick eyebrows, short curly black hair, light stubble, beads of sweat on the forehead",
+  "outfit": "creased brown kurta with a dark grey sleeveless waistcoat, loose white salwar, worn black chappals",
+  "front_view": "shoulders tense, hands fidgeting with a small cloth bag, fearful expression",
+  "side_view": "profile showing a slightly hunched neck and stubble",
+  "back_view": "waistcoat creases, curly hair at the back of the head",
+  "lighting": "even neutral studio light, soft shadows, accurate colors",
+  "camera": "orthographic-style full-body framing for each view, same scale",
+  "consistency_notes": "Should feel human and pitiable."
+}

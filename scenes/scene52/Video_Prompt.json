@@ -1,0 +1,10 @@
+{
+  "scene_number": 52,
+  "duration_seconds": 7,
+  "camera_movement": "quick pan from the radio to the soldiers exiting, then a hold on the empty bunker, 7 seconds",
+  "character_animation": "operator scribbles, officer reads and shouts silently, soldiers rush out in a line",
+  "background_animation": "lantern swinging, dust falling; a distant explosion flash outside where they had been",
+  "lighting_dynamics": "explosion light flashes in through the entrance",
+  "cinematic_pacing": "fast urgent action, then a stillness",
+  "transition": "smoke wipe into the next scene"
+}

@@ -1,0 +1,10 @@
+{
+  "scene_number": 56,
+  "duration_seconds": 6,
+  "camera_movement": "slow rack focus from the moving pawn to the king, 6 seconds",
+  "character_animation": "the pawn slides one square, the king trembles and slowly topples in slow motion",
+  "background_animation": "dust jumps when the king hits the board",
+  "lighting_dynamics": "lamp flickers when the king falls",
+  "cinematic_pacing": "slow motion fall, heavy",
+  "transition": "cut to black on impact"
+}

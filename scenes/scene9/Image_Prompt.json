@@ -1,0 +1,12 @@
+{
+  "scene_number": 9,
+  "style": "2D animated cinematic, Disney and anime hybrid, cel-shaded, painterly backgrounds, subtle film grain, warm dim palette",
+  "scene": "close-up of an old prison register book lying open on a wooden desk",
+  "details": "yellowed brittle pages, handwritten columns in faded ink with illegible script, one row with a blank name space and only a smudged number, an ink pot and a dip pen beside the register, a rubber stamp",
+  "environment": "small prison office, wooden desk with cigarette burns, stacks of dusty files in the background",
+  "lighting": "single bare tungsten bulb hanging above, warm yellow pool of light on the page, dark edges around",
+  "camera": "top-down overhead close-up of the open page",
+  "depth_of_field": "focus on the blank name row, surrounding text softly blurred",
+  "atmosphere": "dust in the bulb light, faint cigarette smoke curling across",
+  "mood": "cold bureaucracy, erased identity"
+}

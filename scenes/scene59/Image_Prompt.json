@@ -1,0 +1,15 @@
+{
+  "scene_number": 59,
+  "style": "2D animated cinematic, Disney and anime hybrid, cel-shaded, painterly backgrounds, subtle film grain, grim desaturated palette",
+  "character": "South Asian man about 35, stocky medium build, dark-brown skin, square face, nervous darting eyes, thick eyebrows, short curly black hair, light stubble, sweat on forehead, creased brown kurta with dark grey sleeveless waistcoat, loose white salwar, now unshaven, kurta torn, bruised face, hands tied to the chair",
+  "secondary_character": "heavy broad South Asian man about 45, olive-brown skin, wide face, cold narrow eyes, thick black moustache, receding oiled black hair, khaki military shirt with sleeves rolled to the elbows, leather belt, no insignia text or flags, leaning over him with both hands on the table",
+  "posture": "Inayat slumped in a wooden chair, head hanging, shoulders shaking",
+  "expression": "Inayat broken and crying; interrogator cold and patient",
+  "environment": "bare concrete interrogation room, a metal table, a single hanging bulb, a bucket in the corner, stains on the wall",
+  "lighting": "single bare bulb directly overhead creating harsh top-down shadows, darkness at the edges",
+  "camera": "medium shot from a high angle, making Inayat look small",
+  "depth_of_field": "both sharp, walls soft",
+  "atmosphere": "cigarette smoke hanging under the bulb",
+  "mood": "despair, collapse",
+  "content_note": "no blood or explicit violence"
+}

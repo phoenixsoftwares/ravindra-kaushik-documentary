@@ -1,0 +1,10 @@
+{
+  "scene_number": 65,
+  "duration_seconds": 5,
+  "camera_movement": "static close-up with a shaking jolt synchronized with the sparks, 5 seconds",
+  "character_animation": "fingers clench into fists violently, straps tighten, trembling, then slowly relax",
+  "background_animation": "sparks bursting, smoke wisps",
+  "lighting_dynamics": "bulb flickers rapidly in sync with the sparks, then steadies",
+  "cinematic_pacing": "sharp jolts then a stillness",
+  "transition": "flash to white, cut"
+}

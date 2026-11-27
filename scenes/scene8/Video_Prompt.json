@@ -1,0 +1,10 @@
+{
+  "scene_number": 8,
+  "duration_seconds": 7,
+  "camera_movement": "slow gentle rotation of the frame by 5 degrees with a very slow zoom into the crack, 7 seconds",
+  "character_animation": "none, point of view of the prisoner",
+  "background_animation": "dust glittering and swirling slowly within the beam, a thin cloud passing across the sky beyond the crack, cobweb thread swaying",
+  "lighting_dynamics": "beam brightens gradually as the cloud moves away",
+  "cinematic_pacing": "dreamlike, slow, slight soft blur at frame edges",
+  "transition": "white light bloom dissolve into next scene"
+}

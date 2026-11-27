@@ -1,0 +1,10 @@
+{
+  "scene_number": 23,
+  "duration_seconds": 6,
+  "camera_movement": "slow handheld-style drift to the right following his eyeline, 6 seconds",
+  "character_animation": "he peeks over the sandbags, ducks down as a red light flash simulates an explosion, breathes heavily, grips the rifle",
+  "background_animation": "stage smoke billowing, paper embers floating down",
+  "lighting_dynamics": "red and orange flashes pulse irregularly like distant explosions",
+  "cinematic_pacing": "tense, punctuated by flashes",
+  "transition": "whip pan to the next scene"
+}

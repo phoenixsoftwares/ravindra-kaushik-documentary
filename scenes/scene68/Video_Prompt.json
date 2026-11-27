@@ -1,0 +1,10 @@
+{
+  "scene_number": 68,
+  "duration_seconds": 7,
+  "camera_movement": "slow push-in, 7 seconds",
+  "character_animation": "the young actor raises his head defiantly; in sync, the prisoner slowly raises his head the same way",
+  "background_animation": "stage curtains dissolve into cell walls",
+  "lighting_dynamics": "the golden spotlight slowly fades into cold grey",
+  "cinematic_pacing": "slow, poetic",
+  "transition": "match dissolve into the next scene"
+}

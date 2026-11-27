@@ -1,0 +1,10 @@
+{
+  "scene_number": 59,
+  "duration_seconds": 6,
+  "camera_movement": "slow circular dolly around the chair, 6 seconds",
+  "character_animation": "Inayat sobbing, head shaking slowly; interrogator lights a cigarette and waits; Inayat finally nods weakly",
+  "background_animation": "bulb swinging, smoke drifting",
+  "lighting_dynamics": "swinging bulb makes shadows sweep across the room",
+  "cinematic_pacing": "slow, oppressive",
+  "transition": "push into Inayat's lips for the next scene"
+}

@@ -1,0 +1,12 @@
+{
+  "character_number": 10,
+  "style": "2D animated cinematic style, Disney and anime hybrid, professional character model sheet, three full-body views side by side on a plain light grey background: front view, side view (profile), back view, identical proportions and colors in all views, clean line art, soft cel shading, neutral studio lighting for color reference, no text, no logos, no flags",
+  "character": "Indian man about 30, medium build, wheatish skin, clean-shaven, neatly side-parted black hair, alert narrow eyes",
+  "outfit": "grey woollen sweater over a white collared shirt, dark trousers, black shoes, holds a small brown leather notebook and a fountain pen",
+  "front_view": "standing with notebook in hand, attentive neutral expression",
+  "side_view": "profile, pen tucked behind the ear",
+  "back_view": "sweater hem, neat haircut",
+  "lighting": "even neutral studio light, soft shadows, accurate colors",
+  "camera": "orthographic-style full-body framing for each view, same scale",
+  "consistency_notes": "Fictionalized, unnamed officer."
+}

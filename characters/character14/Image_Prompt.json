@@ -1,0 +1,12 @@
+{
+  "character_number": 14,
+  "style": "2D animated cinematic style, Disney and anime hybrid, professional character model sheet, three full-body views side by side on a plain light grey background: front view, side view (profile), back view, identical proportions and colors in all views, clean line art, soft cel shading, neutral studio lighting for color reference, no text, no logos, no flags",
+  "character": "South Asian man about 58, upright stocky build, fair-brown skin, square face, neatly combed grey hair, grey moustache, stern but warm eyes",
+  "outfit": "olive-green senior officer uniform with medal ribbons (no readable text), peaked cap with gold detailing, leather belt, black boots, a swagger stick",
+  "front_view": "standing tall, swagger stick under the arm",
+  "side_view": "profile showing medal ribbons and cap visor",
+  "back_view": "straight back, cap from behind",
+  "lighting": "even neutral studio light, soft shadows, accurate colors",
+  "camera": "orthographic-style full-body framing for each view, same scale",
+  "consistency_notes": "Fictionalized, unnamed character."
+}

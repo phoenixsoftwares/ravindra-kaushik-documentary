@@ -1,0 +1,12 @@
+{
+  "character_number": 16,
+  "style": "2D animated cinematic style, Disney and anime hybrid, professional character model sheet, three full-body views side by side on a plain light grey background: front view, side view (profile), back view, identical proportions and colors in all views, clean line art, soft cel shading, neutral studio lighting for color reference, no text, no logos, no flags",
+  "character": "elderly South Asian man about 70, thin, fair-brown wrinkled skin, white trimmed beard, round wire-rimmed spectacles, kind but strict eyes",
+  "outfit": "white kurta pyjama, beige woollen shawl, white skullcap, a silver ring on the right hand",
+  "front_view": "holding a reed pen and a slate, teaching gesture",
+  "side_view": "profile showing beard and spectacles",
+  "back_view": "shawl draped over the shoulders",
+  "lighting": "even neutral studio light, soft shadows, accurate colors",
+  "camera": "orthographic-style full-body framing for each view, same scale",
+  "consistency_notes": "Fictionalized, unnamed character; the silver ring is his key identifying detail in close-ups."
+}

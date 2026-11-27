@@ -1,0 +1,12 @@
+{
+  "scene_number": 30,
+  "style": "2D animated cinematic, Disney and anime hybrid, cel-shaded, painterly backgrounds, subtle film grain, dark mysterious palette with a golden spotlight",
+  "scene": "symbolic composition: the young actor's face in the center, split vertically down the middle",
+  "details": "the left half shows his true face, clean-shaven with wavy combed-back hair and a warm look; the right half shows the same face as a stranger, with a moustache, military-style haircut and cold guarded eyes; a theatre mask floats beside him cracking in two",
+  "environment": "pure dark background with faint theatrical curtain silhouettes",
+  "lighting": "warm golden light on the true half, cold blue light on the stranger half, hard dividing line between them",
+  "camera": "frontal close-up, perfectly symmetrical framing",
+  "depth_of_field": "sharp throughout the face",
+  "atmosphere": "floating dust glowing in both warm and cold light",
+  "mood": "dual identity, deception, destiny"
+}

@@ -1,0 +1,12 @@
+{
+  "character_number": 7,
+  "style": "2D animated cinematic style, Disney and anime hybrid, professional character model sheet, three full-body views side by side on a plain light grey background: front view, side view (profile), back view, identical proportions and colors in all views, clean line art, soft cel shading, neutral studio lighting for color reference, no text, no logos, no flags",
+  "character": "South Asian toddler boy about 2 years old, chubby cheeks, wheatish skin, big dark-brown eyes like his father, short soft black hair",
+  "outfit": "small white cotton kurta and pyjama, barefoot",
+  "front_view": "standing holding a small wooden toy, curious smile",
+  "side_view": "profile showing a round cheek and small nose",
+  "back_view": "small back, soft hair at the nape",
+  "lighting": "even neutral studio light, soft shadows, accurate colors",
+  "camera": "orthographic-style full-body framing for each view, same scale",
+  "consistency_notes": "Include the newborn variant as a small inset on the sheet."
+}

@@ -1,0 +1,10 @@
+{
+  "scene_number": 13,
+  "duration_seconds": 8,
+  "camera_movement": "slow arc from behind her shoulder to a three-quarter side view of her face, 8 seconds",
+  "character_animation": "slow steady breathing, her fingers move bead to bead on the prayer string, slow blinks, she leans forward slightly as if hearing footsteps, then settles back",
+  "background_animation": "a dry leaf rolls down the empty lane, the diya flame sways",
+  "lighting_dynamics": "outside light darkens gradually, the diya light becomes the main source on her face",
+  "cinematic_pacing": "slow, a held pause when she leans forward",
+  "transition": "slow push into close-up for next scene"
+}

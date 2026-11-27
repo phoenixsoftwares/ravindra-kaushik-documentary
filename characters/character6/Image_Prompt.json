@@ -1,0 +1,12 @@
+{
+  "character_number": 6,
+  "style": "2D animated cinematic style, Disney and anime hybrid, professional character model sheet, three full-body views side by side on a plain light grey background: front view, side view (profile), back view, identical proportions and colors in all views, clean line art, soft cel shading, neutral studio lighting for color reference, no text, no logos, no flags",
+  "character": "South Asian woman age 23, slender build, fair-wheatish skin, delicate heart-shaped face, almond-shaped dark eyes, soft gentle smile, long straight black hair mostly covered",
+  "outfit": "pastel-green salwar kameez with subtle white embroidery at the neckline, white chiffon dupatta over the head and shoulders, thin gold earrings",
+  "front_view": "hands lightly holding the dupatta edge, warm trusting expression",
+  "side_view": "profile showing the dupatta drape and long hair falling beneath it",
+  "back_view": "dupatta flowing down the back, kameez hem at the knees",
+  "lighting": "even neutral studio light, soft shadows, accurate colors",
+  "camera": "orthographic-style full-body framing for each view, same scale",
+  "consistency_notes": "Soft warm presence that contrasts with the dark espionage world."
+}

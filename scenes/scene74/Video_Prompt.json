@@ -1,0 +1,10 @@
+{
+  "scene_number": 74,
+  "duration_seconds": 7,
+  "camera_movement": "slow push-in to the paper, then a follow as it passes through the bars, 7 seconds",
+  "character_animation": "he writes quickly, glances at the corridor, folds the letter very small, passes it through the bars, the guard's hand closes over it and withdraws",
+  "background_animation": "lantern light flickering",
+  "lighting_dynamics": "light dims as the guard steps away",
+  "cinematic_pacing": "tense and quiet",
+  "transition": "match cut from the folded letter to the mother unfolding it"
+}

@@ -1,0 +1,10 @@
+{
+  "scene_number": 20,
+  "duration_seconds": 9,
+  "camera_movement": "very slow pull-back and upward crane revealing the grave growing smaller against the wall, 9 seconds",
+  "character_animation": "none",
+  "background_animation": "mist drifting slowly over the mound, dry leaves rolling in the wind, the crow caws silently and flies away",
+  "lighting_dynamics": "light stays flat and grey, a faint darkening at the edges",
+  "cinematic_pacing": "very slow, final, with a 2-second hold at the end",
+  "transition": "fade to black, then title-card style fade into the next chapter"
+}

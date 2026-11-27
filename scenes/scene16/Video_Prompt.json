@@ -1,0 +1,10 @@
+{
+  "scene_number": 16,
+  "duration_seconds": 6,
+  "camera_movement": "static with a slow pull-back, 6 seconds",
+  "character_animation": "a young man's hand in a white kurta sleeve drops one last paper into the flame and pulls back slowly",
+  "background_animation": "flames licking upward, paper curling and turning to ash, embers floating up, smoke drifting",
+  "lighting_dynamics": "firelight flickers strongly, brightening as the new paper catches",
+  "cinematic_pacing": "slow, ritualistic",
+  "transition": "smoke wipe transition into the next scene"
+}

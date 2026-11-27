@@ -1,0 +1,11 @@
+{
+  "scene_number": 8,
+  "style": "2D animated cinematic, Disney and anime hybrid, cel-shaded, painterly backgrounds, subtle film grain, dark palette with silver-blue highlight",
+  "scene": "point-of-view shot looking straight up at the cell ceiling",
+  "environment": "cracked damp ceiling with a jagged narrow gap, a sliver of night sky visible through it, a few stars and the edge of the moon, cobwebs around the crack",
+  "atmosphere": "a thin beam of moonlight pouring down through the crack, visible dust particles glowing inside the beam",
+  "lighting": "single strong silver-blue light source through the crack, surrounding ceiling in near total black",
+  "camera": "low angle point-of-view, crack positioned at the center of the frame",
+  "depth_of_field": "deep focus on the crack and the beam",
+  "mood": "fragile hope, freedom just out of reach"
+}

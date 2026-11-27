@@ -1,0 +1,12 @@
+{
+  "character_number": 15,
+  "style": "2D animated cinematic style, Disney and anime hybrid, professional character model sheet, three full-body views side by side on a plain light grey background: front view, side view (profile), back view, identical proportions and colors in all views, clean line art, soft cel shading, neutral studio lighting for color reference, no text, no logos, no flags",
+  "character": "elderly Indian woman seen from the back and side-back only, upright posture, short hair with a white streak; face never shown",
+  "outfit": "handloom cotton saree with a shawl over the shoulders",
+  "front_view": "not shown: use a silhouette panel only",
+  "side_view": "rear three-quarter view with the face turned away, holding a fountain pen",
+  "back_view": "back view seated at a desk, shawl over the shoulders",
+  "lighting": "even neutral studio light, soft shadows, accurate colors",
+  "camera": "orthographic-style full-body framing for each view, same scale",
+  "consistency_notes": "Never show the face or name the person in any image or video prompt."
+}

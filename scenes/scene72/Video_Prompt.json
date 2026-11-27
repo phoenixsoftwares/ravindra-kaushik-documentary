@@ -1,0 +1,10 @@
+{
+  "scene_number": 72,
+  "duration_seconds": 6,
+  "camera_movement": "slow push-in to the stamp impact, 6 seconds",
+  "character_animation": "pen strikes through a line, the hand lifts the stamp and presses it down firmly",
+  "background_animation": "papers flutter slightly from the impact",
+  "lighting_dynamics": "steady cool light",
+  "cinematic_pacing": "measured, a heavy beat on the stamp",
+  "transition": "stamp impact fades into a prison van montage"
+}

@@ -1,0 +1,10 @@
+{
+  "scene_number": 42,
+  "duration_seconds": 4,
+  "camera_movement": "side tracking shot moving with him along the corridor, 4 seconds",
+  "character_animation": "walking, nodding politely to a passing professor, shifting books under his arm, a quick watchful glance over his shoulder",
+  "background_animation": "students chatting and walking, palm fronds swaying, a bicycle passing",
+  "lighting_dynamics": "his figure moves in and out of the arch shadows rhythmically",
+  "cinematic_pacing": "natural walking pace",
+  "transition": "match cut from the books in his hand to an army recruitment file in the next scene"
+}

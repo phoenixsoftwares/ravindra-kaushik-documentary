@@ -1,0 +1,12 @@
+{
+  "character_number": 2,
+  "style": "2D animated cinematic style, Disney and anime hybrid, professional character model sheet, three full-body views side by side on a plain light grey background: front view, side view (profile), back view, identical proportions and colors in all views, clean line art, soft cel shading, neutral studio lighting for color reference, no text, no logos, no flags",
+  "character": "the same man as the young theatre artist but age 30, slightly broader and more muscular, wheatish-brown skin slightly sun-darkened, same oval face and large dark-brown eyes now guarded and watchful, short black military-style haircut, neatly trimmed thick black moustache, faint tired lines under the eyes",
+  "outfit": "olive-green South Asian army officer uniform, peaked cap with dark visor, rank insignia on shoulder epaulettes, polished black leather belt, black boots, no national flags or readable text",
+  "front_view": "standing at disciplined attention, chin raised, controlled neutral expression hiding inner tension",
+  "side_view": "right profile, upright military posture, cap held under left arm, moustache silhouette clear",
+  "back_view": "straight back, belt line visible, short military haircut at the nape, boots together",
+  "lighting": "even neutral studio light, soft shadows, accurate colors",
+  "camera": "orthographic-style full-body framing for each view, same scale",
+  "consistency_notes": "Must read clearly as the same person as character1: same eyes, nose and jawline."
+}

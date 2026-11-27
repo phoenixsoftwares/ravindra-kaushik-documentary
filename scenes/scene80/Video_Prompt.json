@@ -1,0 +1,10 @@
+{
+  "scene_number": 80,
+  "duration_seconds": 8,
+  "camera_movement": "extremely slow push-in, 8 seconds",
+  "character_animation": "one last slow exhale with visible breath mist, eyes close fully, chest stops moving",
+  "background_animation": "dust in the beam slows down and stops, tiger shadow on the wall fades",
+  "lighting_dynamics": "moonbeam slowly fades to darkness",
+  "cinematic_pacing": "very slow, 2-second hold in silence",
+  "transition": "fade to black"
+}

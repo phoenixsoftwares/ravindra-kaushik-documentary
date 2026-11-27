@@ -1,0 +1,12 @@
+{
+  "scene_number": 2,
+  "style": "2D animated cinematic, Disney and anime hybrid, cel-shaded, painterly backgrounds, subtle film grain, dark muted palette",
+  "scene": "interior of a tiny narrow prison cell",
+  "environment": "rough plastered stone walls covered in green-black damp patches and peeling layers, water droplets trickling down cracks, heavy iron-barred door on the left, a rusted tin bowl on the floor, scratched tally marks on one wall, cobwebs in the upper corners",
+  "weather_time": "late night, cold, humid air",
+  "atmosphere": "faint mist from cold breath, tiny dust particles suspended in a thin shaft of light, puddle on the floor reflecting the bars",
+  "lighting": "almost total darkness, one weak pale moonbeam entering from a crack in the ceiling, bar shadows stretched across the floor, deep crushed blacks in corners",
+  "camera": "wide interior shot, slightly high angle from the upper corner near the door, the room feeling cramped and claustrophobic",
+  "depth_of_field": "medium depth, wall textures sharp, far corner dissolved in shadow",
+  "mood": "suffocating, cold, forgotten"
+}

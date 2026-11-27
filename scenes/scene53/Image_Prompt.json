@@ -1,0 +1,13 @@
+{
+  "scene_number": 53,
+  "style": "2D animated cinematic, Disney and anime hybrid, cel-shaded, painterly backgrounds, subtle film grain, rich formal palette, muted",
+  "character": "an elderly national leader seen only from behind, in a cotton saree with a shawl over her shoulders, short hair, seated at a large desk; face not shown",
+  "props": "a thick classified file with a red top-secret stamp (stylized, unreadable), a fountain pen in her hand, reading glasses on the desk",
+  "environment": "stately government office with tall windows, heavy curtains, a large wooden desk, bookshelves, no flags or readable text",
+  "lighting": "soft daylight through tall windows, silhouette effect on her figure, warm desk lamp on the file",
+  "camera": "over-the-shoulder shot from behind, file in focus",
+  "depth_of_field": "file sharp, her shoulder soft",
+  "atmosphere": "dust in sunbeams",
+  "mood": "dignity, quiet recognition",
+  "content_note": "do not show the leader's face"
+}

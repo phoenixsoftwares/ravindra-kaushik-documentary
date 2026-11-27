@@ -1,0 +1,10 @@
+{
+  "scene_number": 17,
+  "duration_seconds": 7,
+  "camera_movement": "slow arc from side profile to a front three-quarter view, 7 seconds",
+  "character_animation": "lips moving in quiet recitation, slow body sway while reciting, eyes close briefly with a deep breath, then reopen with resolve",
+  "background_animation": "lamp flame trembles, dust drifting in the moonbeam",
+  "lighting_dynamics": "the half-shadow across his face shifts as the flame wavers",
+  "cinematic_pacing": "meditative, slow",
+  "transition": "cross-dissolve into a map for the next scene"
+}

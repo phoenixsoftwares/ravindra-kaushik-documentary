@@ -1,0 +1,12 @@
+{
+  "character_number": 4,
+  "style": "2D animated cinematic style, Disney and anime hybrid, professional character model sheet, three full-body views side by side on a plain dark grey background: front view, side view (profile), back view, identical proportions and colors in all views, clean line art, soft cel shading, neutral studio lighting for color reference, no text, no logos, no flags",
+  "character": "the same man age 49, severely thin and frail, sunken cheeks, pale greyish-brown skin stretched over bones, same large dark-brown eyes now hollow and sorrowful, overgrown grey-black beard, unkempt shoulder-length greying hair, visible ribs and collarbones, faint shackle scars on ankles",
+  "outfit": "torn and stained loose grey prison kurta and pyjama, barefoot",
+  "front_view": "standing weakly, shoulders slumped, hands loosely clasped, distant broken expression",
+  "side_view": "profile showing curved spine and gaunt face, beard covering jawline",
+  "back_view": "visible shoulder blades through thin fabric, matted hair, frayed hem of the kurta",
+  "lighting": "even neutral studio light, soft shadows, accurate colors",
+  "camera": "orthographic-style full-body framing for each view, same scale",
+  "consistency_notes": "Eye shape and nose must stay identical to the earlier versions so viewers recognize him."
+}

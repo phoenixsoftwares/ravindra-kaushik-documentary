@@ -1,0 +1,60 @@
+# Bunty Speaks — push only prompts, details and workflow files.
+# All generated media (images, videos, audio) stays local.
+
+# --- Video ---
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.m4v
+*.gif
+
+# --- Images ---
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.bmp
+*.tif
+*.tiff
+*.heic
+*.psd
+
+# --- Audio ---
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.ogg
+*.flac
+*.opus
+
+# --- Editor project files & renders (Shotcut, etc.) ---
+*.mlt
+*.mlt~
+*.kdenlive
+output/
+renders/
+exports/
+
+# --- Fonts / large binaries ---
+*.ttf
+*.otf
+*.zip
+*.rar
+*.7z
+
+# --- OS / editor junk ---
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+*.swp
+.vscode/
+.idea/
+
+# --- Secrets (never push) ---
+.env
+*.key
+credentials*.json

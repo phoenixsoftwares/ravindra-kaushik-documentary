@@ -1,0 +1,10 @@
+{
+  "scene_number": 67,
+  "duration_seconds": 6,
+  "camera_movement": "locked static time-lapse, 6 seconds",
+  "character_animation": "in time-lapse he grows thinner, beard grows, he shifts positions but never eats",
+  "background_animation": "the light shaft moves across the floor repeatedly as days pass",
+  "lighting_dynamics": "rapid day-night cycles",
+  "cinematic_pacing": "time-lapse, ending on a normal-speed close look at the empty bowl",
+  "transition": "dissolve to the stage flashback"
+}

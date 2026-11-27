@@ -1,0 +1,10 @@
+{
+  "scene_number": 40,
+  "duration_seconds": 4,
+  "camera_movement": "static ground-level shot, then a slow tracking shot along the sand as he crawls through, 4 seconds",
+  "character_animation": "he freezes completely as the searchlight passes overhead, holds breath, then crawls forward, wire scratches his shoulder, he slips free and rolls behind a dune",
+  "background_animation": "sand grains blowing, barbed wire vibrating, scrub shaking",
+  "lighting_dynamics": "searchlight beam sweeps across the frame twice, darkness returns",
+  "cinematic_pacing": "tense, a frozen pause during the light sweep, then quick movement",
+  "transition": "dark sand wipe into the next scene"
+}

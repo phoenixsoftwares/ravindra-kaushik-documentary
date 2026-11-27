@@ -1,0 +1,12 @@
+{
+  "scene_number": 18,
+  "style": "2D animated cinematic, Disney and anime hybrid, cel-shaded, painterly backgrounds, subtle film grain, vintage paper palette",
+  "scene": "an old paper map of the subcontinent pinned on a wooden board",
+  "details": "aged yellowed paper with creased folds, a hand-drawn red ink line along the western border, a red pin on a desert region, a lit match burning a small hole at the edge of the map, no readable text labels",
+  "environment": "dim room with a desk lamp casting a cone of light on the board",
+  "lighting": "warm desk lamp from the top left, flickering match flame adding an orange glow, dark surroundings",
+  "camera": "close-up, slight angle across the map surface",
+  "depth_of_field": "red border line sharp, map edges soft",
+  "atmosphere": "faint smoke from the match",
+  "mood": "leaving the motherland behind"
+}

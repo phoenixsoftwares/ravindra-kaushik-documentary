@@ -1,0 +1,12 @@
+{
+  "scene_number": 11,
+  "style": "2D animated cinematic, Disney and anime hybrid, cel-shaded, painterly backgrounds, subtle film grain, dark painterly palette",
+  "scene": "a long international border fence stretching across a flat desert landscape at night",
+  "environment": "double row of tall barbed-wire fencing on concrete poles, a sandy patrol track between them, floodlight towers spaced far apart, scattered khejri trees and sand dunes on both sides, no flags or text",
+  "weather_time": "late night, cold, clear sky with scattered stars, slight wind lifting fine sand",
+  "atmosphere": "fine sand particles drifting across the ground, thin haze around the floodlights",
+  "lighting": "harsh white floodlight pools on the patrol track, deep blue moonlit darkness beyond, long shadows of fence poles",
+  "camera": "high-angle wide aerial shot, fence line running diagonally from the bottom left to the top right as a dividing line",
+  "depth_of_field": "deep focus, horizon softly fading",
+  "mood": "divided, distant, separation"
+}

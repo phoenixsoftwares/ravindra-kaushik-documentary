@@ -1,0 +1,13 @@
+{
+  "scene_number": 52,
+  "style": "2D animated cinematic, Disney and anime hybrid, cel-shaded, painterly backgrounds, subtle film grain, dark military palette with warm bunker light",
+  "characters": "several Indian army soldiers in olive uniforms and helmets with no readable text, one radio operator with headphones writing a message, an officer reading it",
+  "posture": "radio operator hunched over the set, officer pointing urgently, soldiers grabbing rifles and moving out",
+  "expression": "urgency, alertness",
+  "environment": "sandbagged bunker with wooden beams, a hanging lantern, maps on the wall, ammunition boxes",
+  "lighting": "warm lantern light inside, cold blue night outside the bunker entrance",
+  "camera": "medium-wide shot from inside the bunker",
+  "depth_of_field": "radio operator sharp, soldiers in motion blur",
+  "atmosphere": "dust falling from the ceiling",
+  "mood": "urgent, lifesaving"
+}

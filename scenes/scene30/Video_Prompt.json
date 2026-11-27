@@ -1,0 +1,10 @@
+{
+  "scene_number": 30,
+  "duration_seconds": 8,
+  "camera_movement": "slow push-in toward the dividing line, 8 seconds",
+  "character_animation": "both halves blink in sync, the true half's expression slowly fades while the stranger half's eyes harden, the floating mask cracks fully and its pieces drift apart",
+  "background_animation": "dust shimmering, faint curtain silhouettes swaying",
+  "lighting_dynamics": "cold blue light slowly spreads across the warm half until the whole face turns cold",
+  "cinematic_pacing": "slow, symbolic, ending on a 1-second hold",
+  "transition": "fade to black, then fade into the next scene"
+}

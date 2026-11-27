@@ -1,0 +1,10 @@
+{
+  "scene_number": 4,
+  "duration_seconds": 6,
+  "camera_movement": "static locked shot with an extremely slow push-in, 6 seconds",
+  "character_animation": "two shallow uneven breaths, the second catches and stops for half a second before continuing, lips tremble, throat swallows weakly",
+  "background_animation": "breath mist forms and fades with each exhale",
+  "lighting_dynamics": "subtle dimming of the moonlight during the paused breath",
+  "cinematic_pacing": "deliberate pause on the stopped breath for tension",
+  "transition": "hard cut on the next breath to next scene"
+}

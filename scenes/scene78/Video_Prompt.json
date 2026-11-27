@@ -1,0 +1,10 @@
+{
+  "scene_number": 78,
+  "duration_seconds": 7,
+  "camera_movement": "slow pull-back down the aisle, 7 seconds",
+  "character_animation": "none",
+  "background_animation": "time-lapse: dust accumulates, cobwebs grow, new files are stacked on top until the file disappears",
+  "lighting_dynamics": "light shaft moves through day cycles",
+  "cinematic_pacing": "slow time-lapse",
+  "transition": "fade into the night prison exterior"
+}

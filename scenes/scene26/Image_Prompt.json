@@ -1,0 +1,12 @@
+{
+  "scene_number": 26,
+  "style": "2D animated cinematic, Disney and anime hybrid, cel-shaded, painterly backgrounds, subtle film grain, warm dim palette",
+  "scene": "packed old auditorium seen from the stage looking out at the audience",
+  "characters": "hundreds of audience members in 1970s attire: men in shirts and sweaters with side-parted hair, women in saris, a few students, all frozen motionless, mouths slightly open, eyes wide",
+  "environment": "rows of wooden seats, a balcony tier above, ornate ceiling, exit signs with no readable text",
+  "lighting": "spill from the stage spotlight dimly lighting the front rows, back rows fading into darkness, faint dust visible in the projector-like beam",
+  "camera": "wide reverse shot from center stage, low angle, audience filling the frame",
+  "depth_of_field": "deep focus with the back rows soft",
+  "atmosphere": "still air, floating dust",
+  "mood": "stunned silence, awe"
+}

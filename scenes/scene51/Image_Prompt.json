@@ -1,0 +1,14 @@
+{
+  "scene_number": 51,
+  "style": "2D animated cinematic, Disney and anime hybrid, cel-shaded, painterly backgrounds, subtle film grain, dark tense palette with green radio glow",
+  "character": "the same man as the young theatre artist but now about 27-31 years old, slightly broader and more muscular, wheatish-brown skin slightly sun-darkened, same oval face and large dark-brown eyes now guarded and watchful, short black military-style haircut, neatly trimmed thick black moustache, in a dark sweater, sleeves pushed up",
+  "posture": "hunched over a small table, one hand on a Morse key of a compact hidden radio transmitter, the other holding a pencil over a code sheet",
+  "expression": "intense focus, sweat on his brow, eyes flicking toward the door",
+  "props": "compact 1970s radio transmitter with dials glowing faint green, headphones around his neck, code sheets with stylized unreadable symbols, a matchbox, a candle",
+  "environment": "small storeroom with shelves of old boxes, a loose floorboard lifted to reveal a hiding place, locked wooden door",
+  "lighting": "faint green glow from the radio dials and a single candle, deep shadows, light under the door crack",
+  "camera": "medium close-up from a low side angle",
+  "depth_of_field": "hand on the Morse key sharp, background soft",
+  "atmosphere": "candle smoke, dust",
+  "mood": "danger, espionage, secrecy"
+}

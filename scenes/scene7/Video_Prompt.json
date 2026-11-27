@@ -1,0 +1,10 @@
+{
+  "scene_number": 7,
+  "duration_seconds": 6,
+  "camera_movement": "slow push-in toward the eyes, 6 seconds",
+  "character_animation": "eyes slowly move upward and lock on a point above, one slow blink, tear rolls down the temple into the hair",
+  "background_animation": "dust specks drifting through the light",
+  "lighting_dynamics": "reflection in the pupils brightens slightly",
+  "cinematic_pacing": "slow, intimate",
+  "transition": "match cut from the reflection in the pupil to the ceiling crack in the next scene"
+}

@@ -1,0 +1,12 @@
+{
+  "scene_number": 10,
+  "style": "2D animated cinematic, Disney and anime hybrid, cel-shaded, painterly backgrounds, subtle film grain, dark palette",
+  "characters": "two prison guards in faded khaki uniforms with no insignia text, one heavy-set with a thick moustache holding a lathi, one younger and thin holding a lantern, both standing outside the barred cell door",
+  "expressions": "heavy-set guard with cold contempt, younger guard bored and indifferent",
+  "environment": "narrow prison corridor with damp walls, row of iron cell doors receding into darkness, a rusted number plate on the cell door",
+  "lighting": "lantern light from below casting harsh upward shadows on the guards' faces, cell interior black behind the bars",
+  "camera": "medium shot from inside the cell looking out through the bars, bars in the foreground framing the guards",
+  "depth_of_field": "bars slightly soft in foreground, guards sharp, corridor fading into blur",
+  "atmosphere": "lantern smoke, dust in the air",
+  "mood": "contempt, dehumanization"
+}

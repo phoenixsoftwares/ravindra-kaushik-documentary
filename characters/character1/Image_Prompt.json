@@ -1,0 +1,12 @@
+{
+  "character_number": 1,
+  "style": "2D animated cinematic style, Disney and anime hybrid, professional character model sheet, three full-body views side by side on a plain light grey background: front view, side view (profile), back view, identical proportions and colors in all views, clean line art, soft cel shading, neutral studio lighting for color reference, no text, no logos, no flags",
+  "character": "lean athletic Indian man, age 21, height 5'9\", warm wheatish-brown skin, oval face with sharp jawline, large expressive dark-brown eyes, thick slightly arched eyebrows, short black wavy hair combed back with a side part, clean-shaven, faint confident half-smile",
+  "outfit": "1970s style cream-white cotton kurta with rolled sleeves, loose off-white pyjama, brown leather sandals, thin black wristwatch on left wrist, faded maroon cloth shoulder bag",
+  "front_view": "standing straight, arms relaxed, bag strap across chest, hopeful expression",
+  "side_view": "left profile showing straight nose, defined cheekbone, hair wave visible",
+  "back_view": "broad shoulders, hair neatly tapered at the nape, bag strap crossing the back diagonally",
+  "lighting": "even neutral studio light, soft shadows, accurate colors",
+  "camera": "orthographic-style full-body framing for each view, same scale",
+  "consistency_notes": "This face is the master reference for all four Ravindra versions: keep eye shape, nose and jawline identical across ages."
+}

@@ -1,0 +1,10 @@
+{
+  "scene_number": 36,
+  "duration_seconds": 6,
+  "camera_movement": "slow orbit around him from front to side, 6 seconds",
+  "character_animation": "lips moving rhythmically, gentle forward-back sway, eyes open briefly to check a line in the book then close again",
+  "background_animation": "flock of birds crossing the sky, clothesline cloth fluttering, mist drifting over rooftops",
+  "lighting_dynamics": "sunrise brightens steadily, golden rim light intensifies",
+  "cinematic_pacing": "serene, slow",
+  "transition": "cross-dissolve to the wall of photographs"
+}

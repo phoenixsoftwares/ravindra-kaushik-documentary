@@ -1,0 +1,11 @@
+{
+  "scene_number": 1,
+  "duration_seconds": 8,
+  "camera_movement": "very slow push-in dolly toward the main gate, 8 seconds, slight upward tilt at the end to reveal the watchtower",
+  "character_animation": "no characters; a tiny guard silhouette in the watchtower shifts weight once",
+  "background_animation": "ground fog drifting slowly left to right, dry grass swaying gently in the wind, crows ruffling feathers, one crow takes off and flies out of frame",
+  "lighting_dynamics": "watchtower lamp flickers irregularly twice, clouds slowly pass over the moon dimming the blue light by 30 percent then restoring it",
+  "cinematic_pacing": "slow and heavy, 1-second still hold at start, no sudden motion",
+  "audio_cue_reference": "distant dog bark, wind hum",
+  "transition": "fade in from black at start, slow cross-dissolve into next scene"
+}

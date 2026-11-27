@@ -1,0 +1,12 @@
+{
+  "scene_number": 56,
+  "style": "2D animated cinematic, Disney and anime hybrid, cel-shaded, painterly backgrounds, subtle film grain, dark palette with a single overhead light",
+  "scene": "close-up of an old wooden chessboard on a table",
+  "details": "a black king piece standing alone deep in enemy territory, a single small pawn being moved by an unseen hand, a thin crack running across the board",
+  "environment": "dark room, only the table visible",
+  "lighting": "single overhead lamp creating a harsh cone of light, deep shadows",
+  "camera": "low angle macro close-up at board level",
+  "depth_of_field": "very shallow, king sharp, pawn soft",
+  "atmosphere": "dust in the light",
+  "mood": "fate, doom, irreversible mistake"
+}

@@ -1,0 +1,10 @@
+{
+  "scene_number": 71,
+  "duration_seconds": 6,
+  "camera_movement": "slow push from behind the judges toward the dock, 6 seconds",
+  "character_animation": "center judge reads a paper and strikes the gavel, the prisoner's chains clink as he straightens, he closes his eyes",
+  "background_animation": "ceiling fans rotating, dust swirling",
+  "lighting_dynamics": "a cloud dims the light shafts as the gavel falls",
+  "cinematic_pacing": "slow, formal, a sharp gavel beat",
+  "transition": "gavel strike cut to the next scene"
+}

@@ -1,0 +1,10 @@
+{
+  "scene_number": 70,
+  "duration_seconds": 6,
+  "camera_movement": "very slow push-in to his eyes, 6 seconds",
+  "character_animation": "interrogator slams the table in the background and storms out, the prisoner does not flinch, a slow single blink",
+  "background_animation": "smoke shaking after the table slam",
+  "lighting_dynamics": "bulb shakes with the slam, light trembling on his face",
+  "cinematic_pacing": "slow with a sudden slam",
+  "transition": "door slam cut to the courtroom"
+}

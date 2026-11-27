@@ -1,0 +1,12 @@
+{
+  "character_number": 12,
+  "style": "2D animated cinematic style, Disney and anime hybrid, professional character model sheet, three full-body views side by side on a plain light grey background: front view, side view (profile), back view, identical proportions and colors in all views, clean line art, soft cel shading, neutral studio lighting for color reference, no text, no logos, no flags",
+  "character": "heavy-set South Asian man about 50, dark-brown skin, round face, thick drooping moustache, heavy eyebrows, short grey-black hair",
+  "outfit": "faded khaki prison guard uniform with no insignia text, khaki beret, leather belt, worn black boots, wooden lathi",
+  "front_view": "standing with the lathi held across the body, contemptuous expression",
+  "side_view": "profile showing a big belly and moustache",
+  "back_view": "broad back, belt and lathi",
+  "lighting": "even neutral studio light, soft shadows, accurate colors",
+  "camera": "orthographic-style full-body framing for each view, same scale",
+  "consistency_notes": "Fictionalized, unnamed character."
+}

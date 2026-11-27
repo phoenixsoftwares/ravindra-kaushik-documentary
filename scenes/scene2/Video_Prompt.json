@@ -1,0 +1,10 @@
+{
+  "scene_number": 2,
+  "duration_seconds": 7,
+  "camera_movement": "slow horizontal pan from the iron door toward the back wall, 7 seconds, slight handheld sway for unease",
+  "character_animation": "none",
+  "background_animation": "water droplet slides down a crack and drips into the puddle creating small ripples, dust particles drift in the moonbeam, a cockroach crawls slowly along the wall base",
+  "lighting_dynamics": "moonbeam slowly brightens and dims as clouds pass, bar shadows shift very slightly",
+  "cinematic_pacing": "slow, uncomfortable, lingering on the wall textures",
+  "transition": "match cut on the dripping water to the next scene"
+}

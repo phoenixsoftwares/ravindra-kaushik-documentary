@@ -1,0 +1,13 @@
+{
+  "scene_number": 5,
+  "style": "2D animated cinematic, Disney and anime hybrid, cel-shaded, painterly backgrounds, subtle film grain, desaturated palette",
+  "character": "same frail prisoner, now turned on his side, body curled forward in a violent cough, one hand pressed against his mouth, a small dark stain on the palm",
+  "expression": "eyes squeezed shut, face contorted in pain, veins visible on the temple",
+  "outfit": "torn grey prison kurta",
+  "environment": "iron cot, thin blanket crumpled, tin bowl tipped over on the floor",
+  "lighting": "moonlight from above catching the curved spine and shoulder, harsh shadows across the face",
+  "camera": "medium close-up, eye-level from beside the cot, subject in the center",
+  "depth_of_field": "shallow, focus on face and hand",
+  "atmosphere": "dust particles shaken into the air by the movement",
+  "mood": "agonizing, sickly"
+}

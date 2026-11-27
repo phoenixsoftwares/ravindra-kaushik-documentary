@@ -1,0 +1,15 @@
+{
+  "scene_number": 67,
+  "style": "2D animated cinematic, Disney and anime hybrid, cel-shaded, painterly backgrounds, subtle film grain, desaturated palette",
+  "character": "the same man about 32-35, badly beaten and thin, bruised wheatish skin, swollen left eye, split lip, moustache overgrown into a rough stubble beard, matted short black hair, large dark-brown eyes still defiant",
+  "outfit": "torn, stained loose grey prison kurta and pyjama, barefoot",
+  "posture": "sitting on the floor against the wall, knees pulled up, arms around them",
+  "expression": "weak, hollow-eyed, still silent",
+  "props": "an empty dented tin bowl in front of him, a cup with no water",
+  "environment": "small concrete cell, iron door with a slot",
+  "lighting": "a thin shaft of light through the door slot falling on the empty bowl",
+  "camera": "medium shot at floor level",
+  "depth_of_field": "bowl in the foreground sharp, him slightly soft",
+  "atmosphere": "dust in the light",
+  "mood": "deprivation, endurance"
+}

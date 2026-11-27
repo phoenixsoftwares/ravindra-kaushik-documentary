@@ -1,0 +1,10 @@
+{
+  "scene_number": 82,
+  "duration_seconds": 6,
+  "camera_movement": "slow lateral slide along the mound, 6 seconds",
+  "character_animation": "none",
+  "background_animation": "a dry leaf blows across the mound and away, mist drifting",
+  "lighting_dynamics": "a faint warm ray of sun touches the stone for a moment then fades",
+  "cinematic_pacing": "slow, silent",
+  "transition": "match cut from the stone to the haveli doorstep"
+}

@@ -1,0 +1,12 @@
+{
+  "character_number": 17,
+  "style": "2D animated cinematic style, Disney and anime hybrid, professional character model sheet, three full-body views side by side on a plain light grey background: front view, side view (profile), back view, identical proportions and colors in all views, clean line art, soft cel shading, neutral studio lighting for color reference, no text, no logos, no flags",
+  "character": "two thin South Asian men about 40 and 55, dark weathered skin, gaunt faces, stubble, one with a grey beard",
+  "outfit": "shabby grey kurtas and dhoti-style lower garments, loosely tied cloth turbans, barefoot, carrying long iron shovels",
+  "front_view": "both standing side by side holding shovels, blank expressions",
+  "side_view": "profiles with shovels resting on their shoulders",
+  "back_view": "bent backs, turbans from behind",
+  "lighting": "even neutral studio light, soft shadows, accurate colors",
+  "camera": "orthographic-style full-body framing for each view, same scale",
+  "consistency_notes": "Show both men on one sheet."
+}

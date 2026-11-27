@@ -1,0 +1,12 @@
+{
+  "scene_number": 4,
+  "style": "2D animated cinematic, Disney and anime hybrid, cel-shaded, painterly backgrounds, subtle film grain, desaturated palette",
+  "character": "same frail bearded prisoner, close-up on cracked dry lips slightly parted and the bony chest under the thin grey kurta",
+  "details": "faint visible breath mist from the mouth in the cold air, sweat beads on the forehead, collarbones sharply defined",
+  "expression": "struggling, each breath an effort",
+  "environment": "blurred damp wall behind",
+  "lighting": "cold moonlight from top, soft shadow under the jaw, faint highlight on the breath mist",
+  "camera": "tight close-up, slightly high angle looking down at the face and chest",
+  "depth_of_field": "very shallow, lips and mist sharp, everything else soft",
+  "mood": "fragile, breathless, painful"
+}

@@ -1,0 +1,10 @@
+{
+  "scene_number": 81,
+  "duration_seconds": 7,
+  "camera_movement": "static wide shot with a slow pull-back, 7 seconds",
+  "character_animation": "workers shovel earth mechanically, then shoulder their shovels and walk away without looking back",
+  "background_animation": "mist drifting, dust from the shovels, crow tilting its head",
+  "lighting_dynamics": "light stays flat and grey",
+  "cinematic_pacing": "slow, mechanical",
+  "transition": "cut to a close-up of the bare grave"
+}

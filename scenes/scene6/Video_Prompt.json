@@ -1,0 +1,10 @@
+{
+  "scene_number": 6,
+  "duration_seconds": 5,
+  "camera_movement": "static, imperceptibly slow zoom-in, 5 seconds",
+  "character_animation": "fingers tighten into the fabric, tremble, then slowly loosen and relax",
+  "background_animation": "faint movement of fabric with weak heartbeats",
+  "lighting_dynamics": "light pulses very subtly in rhythm with an irregular heartbeat, slowing down",
+  "cinematic_pacing": "slow, rhythm slowing toward the end",
+  "transition": "slow fade toward next scene"
+}

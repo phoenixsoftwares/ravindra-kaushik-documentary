@@ -1,0 +1,10 @@
+{
+  "scene_number": 43,
+  "duration_seconds": 4,
+  "camera_movement": "slow low-angle push-in from behind as the gate opens, 4 seconds",
+  "character_animation": "he straightens his collar, tightens grip on the file, steps forward as the gate slowly swings open",
+  "background_animation": "sentries turning heads, dust swirling, flag-less pole rope tapping",
+  "lighting_dynamics": "bar shadows slide off his body as the gate opens and sunlight floods over him",
+  "cinematic_pacing": "slow and bold",
+  "transition": "white flash of sunlight into the next scene"
+}

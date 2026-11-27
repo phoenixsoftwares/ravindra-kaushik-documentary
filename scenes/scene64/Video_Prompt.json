@@ -1,0 +1,10 @@
+{
+  "scene_number": 64,
+  "duration_seconds": 6,
+  "camera_movement": "slow static hold with a gentle push-in, 6 seconds",
+  "character_animation": "the shadow sways slowly like a pendulum, arms hanging",
+  "background_animation": "chain swaying, water dripping",
+  "lighting_dynamics": "light swings slightly making the shadow stretch",
+  "cinematic_pacing": "slow, painful",
+  "transition": "cut to the next scene"
+}

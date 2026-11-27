@@ -1,0 +1,10 @@
+{
+  "scene_number": 60,
+  "duration_seconds": 5,
+  "camera_movement": "static, with a quick snap zoom onto the red circle at the end, 5 seconds",
+  "character_animation": "lips tremble and form a name silently, the interrogator's pen writes quickly and circles the name twice",
+  "background_animation": "smoke curling",
+  "lighting_dynamics": "bulb flickers as the circle is completed",
+  "cinematic_pacing": "slow whisper, then a sharp snap",
+  "transition": "hard cut to the next scene"
+}

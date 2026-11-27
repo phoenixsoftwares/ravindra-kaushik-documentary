@@ -1,0 +1,22 @@
+{
+  "scene_number": "disclaimer",
+  "style": "minimal cinematic title card, clean modern typography, documentary film style",
+  "background": "solid pure black background, completely empty, no texture, no gradient, no objects",
+  "text_line_1": {
+    "content": "Based on public accounts, family testimony and widely reported legends.",
+    "font": "clean modern sans-serif, medium weight",
+    "color": "soft white",
+    "size": "small",
+    "position": "exact center of the frame"
+  },
+  "text_line_2": {
+    "content": "Some scenes are dramatized.",
+    "font": "same sans-serif, regular weight",
+    "color": "light grey, slightly dimmer than line 1",
+    "size": "slightly smaller than line 1",
+    "position": "directly below line 1, centered"
+  },
+  "layout": "both lines horizontally centered, generous empty black space around the text, 16:9 frame",
+  "mood": "serious, quiet, respectful",
+  "rules": "spell the text exactly as written, no extra words, no logos, no watermark"
+}

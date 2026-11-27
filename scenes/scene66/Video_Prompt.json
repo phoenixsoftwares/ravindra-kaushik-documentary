@@ -1,0 +1,10 @@
+{
+  "scene_number": 66,
+  "duration_seconds": 5,
+  "camera_movement": "slow rack focus from the pliers to the trembling hand, 5 seconds",
+  "character_animation": "fingers trembling, slowly curling inward",
+  "background_animation": "faint dust drifting",
+  "lighting_dynamics": "bulb swaying, glint moving across the pliers",
+  "cinematic_pacing": "slow, uncomfortable",
+  "transition": "cut to the next scene"
+}

@@ -1,0 +1,10 @@
+{
+  "scene_number": 10,
+  "duration_seconds": 7,
+  "camera_movement": "static shot through the bars, then a slow rack focus from the guards to the rusted number plate, 7 seconds",
+  "character_animation": "heavy-set guard glances inside with contempt, spits to the side and walks away, younger guard yawns, lantern swaying in his hand as he follows",
+  "background_animation": "lantern flame flickers, shadows of the bars sweep across the walls as the lantern moves away",
+  "lighting_dynamics": "corridor darkens gradually as the lantern light recedes, leaving only the number plate faintly lit",
+  "cinematic_pacing": "unhurried, ending on a 1-second hold on the number plate",
+  "transition": "slow fade to black, then cross-fade to the next scene"
+}

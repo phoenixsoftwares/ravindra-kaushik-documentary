@@ -1,0 +1,12 @@
+{
+  "scene_number": 78,
+  "style": "2D animated cinematic, Disney and anime hybrid, cel-shaded, painterly backgrounds, subtle film grain, dusty sepia palette",
+  "scene": "a long dim archive room with tall steel racks crammed with old files",
+  "details": "one khaki file with a red string on a high shelf, gradually buried under dust and other files",
+  "environment": "steel racks, cobwebs, a small high window",
+  "lighting": "a single shaft of light from the high window illuminating dust",
+  "camera": "medium shot at shelf level",
+  "depth_of_field": "file sharp, racks receding into blur",
+  "atmosphere": "thick dust particles in the light",
+  "mood": "forgotten, abandoned"
+}

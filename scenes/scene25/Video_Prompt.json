@@ -1,0 +1,10 @@
+{
+  "scene_number": 25,
+  "duration_seconds": 6,
+  "camera_movement": "very slow push-in toward his eyes, 6 seconds",
+  "character_animation": "a shadowed hand grips his jaw and shakes it, he does not blink, a bead of sweat rolls down his temple, slow steady breathing through the nose",
+  "background_animation": "haze drifting faintly",
+  "lighting_dynamics": "spotlight slowly intensifies until his eyes glow",
+  "cinematic_pacing": "slow, intense, unblinking hold at the end",
+  "transition": "cut to black for half a second, then to the audience"
+}

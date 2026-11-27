@@ -1,0 +1,12 @@
+{
+  "character_number": 3,
+  "style": "2D animated cinematic style, Disney and anime hybrid, professional character model sheet, three full-body views side by side on a plain dark grey background: front view, side view (profile), back view, identical proportions and colors in all views, clean line art, soft cel shading, neutral studio lighting for color reference, no text, no logos, no flags",
+  "character": "the same man age 33, badly beaten and thin, bruised wheatish skin, swollen left eye, split lip, moustache overgrown into a rough stubble beard, matted short black hair, large dark-brown eyes still defiant",
+  "outfit": "torn, stained loose grey prison kurta and pyjama, barefoot; iron chains on wrists and ankles for the courtroom scene",
+  "front_view": "standing with shoulders slightly hunched but head held up, hands chained in front, defiant stare",
+  "side_view": "profile showing swollen eye, stubble beard and thin neck",
+  "back_view": "torn kurta revealing thin shoulders, chains hanging between ankles",
+  "lighting": "even neutral studio light, soft shadows, accurate colors",
+  "camera": "orthographic-style full-body framing for each view, same scale",
+  "consistency_notes": "Keep injuries non-graphic (bruises and swelling only, no blood or open wounds)."
+}

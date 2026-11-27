@@ -1,0 +1,10 @@
+{
+  "scene_number": 3,
+  "duration_seconds": 8,
+  "camera_movement": "slow lateral tracking shot along the length of the cot from feet to face, 8 seconds",
+  "character_animation": "very shallow irregular breathing, chest barely rising, fingers of the hanging hand twitch faintly once, slow heavy blink",
+  "background_animation": "blanket edge stirs slightly in a draft, dust drifting in the moonlight",
+  "lighting_dynamics": "moonlight shifts subtly across his face as the camera moves, shadows deepen in the eye sockets",
+  "cinematic_pacing": "very slow, solemn, a 1-second hold on the face at the end",
+  "transition": "slow push into close-up, continuing into next scene"
+}

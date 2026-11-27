@@ -1,0 +1,9 @@
+{
+  "scene_number": "disclaimer",
+  "duration_seconds": 5,
+  "audio": "silent video, no sound, no music",
+  "camera_movement": "completely static",
+  "animation": "starts on pure black, line 1 slowly fades in over 1 second, line 2 fades in 0.5 seconds later, both hold steady, then everything fades back to black in the last second",
+  "cinematic_pacing": "slow, calm and serious",
+  "transition": "fade to black into scene 1"
+}

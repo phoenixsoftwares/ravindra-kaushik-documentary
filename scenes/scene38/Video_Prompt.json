@@ -1,0 +1,10 @@
+{
+  "scene_number": 38,
+  "duration_seconds": 6,
+  "camera_movement": "static wide shot, slow push-in toward the door, 6 seconds",
+  "character_animation": "he clenches and opens his fist, stands up slowly, walks toward the door, door opens with light spilling out and closes behind him",
+  "background_animation": "tube light buzzing with a faint flicker, a moth hitting the light",
+  "lighting_dynamics": "bright light spill when the door opens, then the corridor returns to cold white",
+  "cinematic_pacing": "slow, heavy, a held beat on the closed door",
+  "transition": "hold on the closed door, then cut to the next scene"
+}

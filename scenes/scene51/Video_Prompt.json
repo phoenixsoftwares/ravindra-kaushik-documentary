@@ -1,0 +1,10 @@
+{
+  "scene_number": 51,
+  "duration_seconds": 7,
+  "camera_movement": "slow push-in to the Morse key with subtle handheld tension, 7 seconds",
+  "character_animation": "fingers tapping the Morse key rapidly, he pauses when a shadow passes under the door, holds his breath, then resumes",
+  "background_animation": "candle flame trembling, radio needle twitching",
+  "lighting_dynamics": "radio dials pulse with each signal, a shadow crosses the door light",
+  "cinematic_pacing": "tense, staccato rhythm with a held pause",
+  "transition": "match cut from the radio signal to a radio receiver in an Indian bunker"
+}

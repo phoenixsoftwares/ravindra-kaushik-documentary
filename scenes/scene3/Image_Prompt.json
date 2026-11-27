@@ -1,0 +1,13 @@
+{
+  "scene_number": 3,
+  "style": "2D animated cinematic, Disney and anime hybrid, cel-shaded, painterly backgrounds, subtle film grain, desaturated palette",
+  "character": "extremely thin man about 49 years old, gaunt sunken cheeks, pale greyish-brown skin stretched over bones, overgrown grey-black beard, matted shoulder-length greying hair, large dark-brown hollow eyes half open, visible ribs and collarbones",
+  "outfit": "torn, stained loose grey prison kurta and pyjama, barefoot, faint shackle scars on ankles",
+  "posture": "lying on his back on a narrow rusted iron cot with no mattress, only a thin torn blanket, one arm hanging limply off the edge, head tilted slightly upward",
+  "expression": "exhausted, distant, quietly suffering",
+  "environment": "same damp cell, iron cot against the wall, tin bowl beside the cot",
+  "lighting": "pale cold moonlight falling across his face and chest from above, rest of the body in shadow, sharp rim light on cheekbone",
+  "camera": "medium-wide shot from the side at cot level, body filling the lower half of the frame, ceiling crack hinted at the top",
+  "depth_of_field": "shallow, focus on the face and chest, background wall soft",
+  "mood": "frail, tragic, near death"
+}

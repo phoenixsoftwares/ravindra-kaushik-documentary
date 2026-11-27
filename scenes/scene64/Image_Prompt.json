@@ -1,0 +1,13 @@
+{
+  "scene_number": 64,
+  "style": "2D animated cinematic, Disney and anime hybrid, cel-shaded, painterly backgrounds, subtle film grain, extremely dark palette",
+  "scene": "a large shadow on a damp concrete wall showing the silhouette of a man hanging upside down by his ankles from a ceiling hook",
+  "details": "rope and chain shadows, the actual body out of frame, a single bulb off-screen casting the shadow",
+  "environment": "bare wall with water stains, a chain on the floor",
+  "lighting": "single hard light source creating a sharp shadow",
+  "camera": "medium shot of the wall",
+  "depth_of_field": "sharp shadow edges",
+  "atmosphere": "dust in the light",
+  "mood": "torture, endurance",
+  "content_note": "only shadow, no explicit violence"
+}

@@ -1,0 +1,12 @@
+{
+  "scene_number": 12,
+  "style": "2D animated cinematic, Disney and anime hybrid, cel-shaded, painterly backgrounds, subtle film grain, warm nostalgic palette",
+  "scene": "exterior of an old two-storey Rajasthani haveli on a quiet small-town street at dusk",
+  "environment": "sandstone facade with faded ochre paint, carved wooden jharokha balconies, arched wooden main door with iron studs, a few potted tulsi plants, dusty unpaved lane, an electric pole with sagging wires, a cycle leaning against the wall",
+  "weather_time": "dusk, around 6 PM, hazy winter evening",
+  "atmosphere": "dust hanging in the golden air, smoke from a distant chulha drifting, birds returning to the trees",
+  "lighting": "low orange sunset light from the left, long soft shadows across the facade, a single warm diya glowing in a niche near the door",
+  "camera": "wide shot at street level, slightly low angle, haveli centered with the door as the focal point",
+  "depth_of_field": "medium depth, foreground lane slightly soft",
+  "mood": "nostalgic, quiet, melancholic"
+}

@@ -1,0 +1,12 @@
+{
+  "character_number": 9,
+  "style": "2D animated cinematic style, Disney and anime hybrid, professional character model sheet, three full-body views side by side on a plain light grey background: front view, side view (profile), back view, identical proportions and colors in all views, clean line art, soft cel shading, neutral studio lighting for color reference, no text, no logos, no flags",
+  "character": "Indian man age 50, tall and composed, light-brown skin, long narrow face, sharp calculating eyes behind thick black-framed glasses, salt-and-pepper hair neatly combed back, thin grey moustache",
+  "outfit": "1970s dark charcoal safari suit, white undershirt collar visible, black leather shoes, folded newspaper under the arm",
+  "front_view": "hands clasped behind the back, unreadable calm expression",
+  "side_view": "profile showing the glasses frame and straight posture",
+  "back_view": "safari suit belt at the back, neatly combed hair",
+  "lighting": "even neutral studio light, soft shadows, accurate colors",
+  "camera": "orthographic-style full-body framing for each view, same scale",
+  "consistency_notes": "Fictionalized, unnamed officer."
+}

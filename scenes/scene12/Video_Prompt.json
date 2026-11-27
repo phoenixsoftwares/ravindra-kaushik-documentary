@@ -1,0 +1,10 @@
+{
+  "scene_number": 12,
+  "duration_seconds": 7,
+  "camera_movement": "slow push-in along the lane toward the haveli door, 7 seconds",
+  "character_animation": "none in focus, a distant villager with a bundle walks past in the far background",
+  "background_animation": "birds flying across the sky in a loose flock, chulha smoke curling, dust drifting in the sunbeams, the diya flame wavering",
+  "lighting_dynamics": "sunlight gradually fades from orange to dim violet over the shot",
+  "cinematic_pacing": "slow, calm, reflective",
+  "transition": "smooth dissolve through the door into the next scene"
+}

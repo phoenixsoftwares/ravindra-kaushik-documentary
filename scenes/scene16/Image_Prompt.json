@@ -1,0 +1,12 @@
+{
+  "scene_number": 16,
+  "style": "2D animated cinematic, Disney and anime hybrid, cel-shaded, painterly backgrounds, subtle film grain, dark palette with fiery orange accents",
+  "scene": "close-up of personal identity papers burning in a small metal tray",
+  "details": "an old identity card with a blank photo area, a school certificate, handwritten letters, all curling and blackening at the edges, glowing embers, no readable text",
+  "environment": "dark room, plain wooden table surface, a matchbox lying beside the tray",
+  "lighting": "orange firelight as the only light source, flickering shadows, glowing edges on the curling paper",
+  "camera": "close-up, slightly top-down angle",
+  "depth_of_field": "shallow, burning edges sharp, background black",
+  "atmosphere": "rising smoke curls, floating ash particles, sparks",
+  "mood": "erasure, sacrifice, no return"
+}

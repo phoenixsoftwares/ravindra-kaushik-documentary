@@ -1,0 +1,10 @@
+{
+  "scene_number": 18,
+  "duration_seconds": 7,
+  "camera_movement": "slow tracking shot along the red border line from bottom to top, 7 seconds",
+  "character_animation": "a young man's hand traces the red line with one finger, pauses at the border, then pulls away",
+  "background_animation": "the map edge slowly burns and curls inward, smoke rising",
+  "lighting_dynamics": "flame light grows as the burn spreads",
+  "cinematic_pacing": "steady, heavy pause when the finger stops at the border",
+  "transition": "the burning map fades into the dark desert in the next scene"
+}

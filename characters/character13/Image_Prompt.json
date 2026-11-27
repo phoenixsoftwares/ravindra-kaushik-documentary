@@ -1,0 +1,12 @@
+{
+  "character_number": 13,
+  "style": "2D animated cinematic style, Disney and anime hybrid, professional character model sheet, three full-body views side by side on a plain light grey background: front view, side view (profile), back view, identical proportions and colors in all views, clean line art, soft cel shading, neutral studio lighting for color reference, no text, no logos, no flags",
+  "character": "thin South Asian man about 25, light-brown skin, narrow face, sleepy eyes, thin moustache, short black hair",
+  "outfit": "faded loose khaki prison guard uniform with no insignia text, khaki beret, black boots, holding an old kerosene lantern",
+  "front_view": "holding the lantern at waist height, yawning slightly",
+  "side_view": "profile showing a thin frame and loose uniform",
+  "back_view": "loose shirt tucked unevenly, lantern visible at the side",
+  "lighting": "even neutral studio light, soft shadows, accurate colors",
+  "camera": "orthographic-style full-body framing for each view, same scale",
+  "consistency_notes": "Fictionalized, unnamed character."
+}

@@ -1,0 +1,13 @@
+{
+  "scene_number": 1,
+  "style": "2D animated cinematic, Disney and anime hybrid, cel-shaded, painterly backgrounds, subtle film grain, dark painterly backgrounds",
+  "scene": "establishing shot of an old colonial-era South Asian central prison at night",
+  "environment": "massive weathered brick walls stained with damp, tall iron main gate with rust streaks, coiled barbed wire on top of the walls, a single watchtower with a dim yellow lamp, dry dusty ground outside, leafless neem tree on the left edge",
+  "weather_time": "2:30 AM, cold late-November night, thin low fog hugging the ground, cloudy sky with the moon partly visible",
+  "atmosphere": "floating dust particles, faint mist around the lamp, distant silhouettes of crows on the wall",
+  "lighting": "cold blue moonlight from top right, warm sickly yellow lamp glow from the watchtower, deep black shadows along the wall base, strong contrast",
+  "camera": "extreme wide shot, low angle from ground level, prison wall dominating two-thirds of the frame, watchtower placed on the right third",
+  "depth_of_field": "deep focus, foreground dry grass slightly soft",
+  "mood": "oppressive, lonely, ominous silence",
+  "text_overlay": "none"
+}

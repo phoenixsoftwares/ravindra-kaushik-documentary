@@ -1,0 +1,11 @@
+{
+  "duration_seconds": 6,
+  "style": "2D animated cinematic, Disney and anime hybrid, cel-shaded, theatrical lighting",
+  "subject": "a theatre stage performance: a young actor in a costume uniform kneels at center stage while two other actors in dark costumes stand behind him, all lit by a single stage spotlight",
+  "camera_movement": "slow tilt down from the stage lights to the kneeling actor, then a slow push-in",
+  "character_animation": "the kneeling actor breathes deeply, his costume helmet rests on the floor beside him, he slowly lifts his head and looks up with a determined expression; the actors behind him stand still",
+  "background_animation": "stage haze drifting across the floorboards, dust floating in the spotlight beam, curtains swaying gently",
+  "lighting_dynamics": "warm red side light slowly fades, leaving a cool blue spotlight",
+  "cinematic_pacing": "slow and dramatic, holding on his face at the end",
+  "transition": "hard cut to close-up"
+}

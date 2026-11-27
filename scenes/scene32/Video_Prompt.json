@@ -1,0 +1,10 @@
+{
+  "scene_number": 32,
+  "duration_seconds": 7,
+  "camera_movement": "slow push-in along the desk following the file as it slides, 7 seconds",
+  "character_animation": "handler slides the file slowly with two fingers and withdraws his hand, young man's eyes drop to the file, his fingers twitch on his knee, handler adjusts his glasses",
+  "background_animation": "ceiling fan turning slowly, cigarette smoke curling upward",
+  "lighting_dynamics": "lamp flickers once as a fan shadow passes over it",
+  "cinematic_pacing": "slow, deliberate, silent tension",
+  "transition": "rack focus from the file to the young man's face, flowing into next scene"
+}

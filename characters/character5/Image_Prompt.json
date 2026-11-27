@@ -1,0 +1,12 @@
+{
+  "character_number": 5,
+  "style": "2D animated cinematic style, Disney and anime hybrid, professional character model sheet, three full-body views side by side on a plain light grey background: front view, side view (profile), back view, identical proportions and colors in all views, clean line art, soft cel shading, neutral studio lighting for color reference, no text, no logos, no flags",
+  "character": "elderly Indian woman around 70, small stooped frame, wheatish wrinkled skin, fully grey hair in a low bun, soft round face, tired kind dark eyes, fine wrinkles at eye corners, faded red bindi",
+  "outfit": "simple pale-yellow cotton saree with a thin brown border, pallu draped over the head, plain glass bangles on both wrists, thin black-bead mangalsutra",
+  "front_view": "hands folded at the waist holding prayer beads, gentle anxious expression",
+  "side_view": "profile showing the saree pallu over the head and the bun shape, slight stoop",
+  "back_view": "saree pleats and border falling neatly, pallu covering the hair",
+  "lighting": "even neutral studio light, soft shadows, accurate colors",
+  "camera": "orthographic-style full-body framing for each view, same scale",
+  "consistency_notes": "Also usable as a younger variant (age 50, black hair with grey streaks) if needed."
+}
